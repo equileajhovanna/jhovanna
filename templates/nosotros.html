@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sobre Nosotros</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- NAVBAR -->
+    <nav class="bg-blue-500 text-white shadow mb-8">
+        <div class="max-w-3xl mx-auto flex justify-between items-center px-6 py-4">
+            <a href="{% url 'registrarse' %}" class="font-semibold hover:text-blue-200 transition">Registrarse</a>
+            <a href="{% url 'sesion' %}" class="font-semibold hover:text-blue-200 transition">Sesión</a>
+            <a href="{% url 'nosotros' %}" class="font-semibold hover:text-blue-200 transition">Nosotros</a>
+        </div>
+    </nav>
+    <header class="bg-white shadow p-6 mb-8">
+        <h1 class="text-3xl font-bold text-center text-gray-900">Sobre Nosotros</h1>
+    </header>
+    <main class="max-w-3xl mx-auto px-6">
+        <section class="mb-8 bg-white rounded-lg shadow p-6">
+            <h2 class="text-xl font-semibold mb-2 text-gray-700">Nuestra Historia</h2>
+            <p class="text-gray-600">
+                Somos una empresa dedicada a brindar soluciones innovadoras en tecnología. 
+                Nuestro equipo está formado por profesionales apasionados y comprometidos con la excelencia.
+            </p>
+        </section>
+        <section class="mb-8 bg-white rounded-lg shadow p-6">
+            <h2 class="text-xl font-semibold mb-2 text-gray-700">Misión</h2>
+            <p class="text-gray-600">
+                Ofrecer productos y servicios de calidad que mejoren la vida de nuestros clientes.
+            </p>
+        </section>
+        <section class="mb-8 bg-white rounded-lg shadow p-6">
+            <h2 class="text-xl font-semibold mb-2 text-gray-700">Visión</h2>
+            <p class="text-gray-600">
+                Ser líderes en el sector tecnológico, reconocidos por nuestra innovación y responsabilidad social.
+            </p>
+        </section>
+        <section class="mb-8 bg-white rounded-lg shadow p-6">
+            <h2 class="text-xl font-semibold mb-2 text-gray-700">Valores</h2>
+            <ul class="list-disc pl-6 text-gray-600">
+                <li>Innovación</li>
+                <li>Compromiso</li>
+                <li>Responsabilidad</li>
+                <li>Trabajo en equipo</li>
+            </ul>
+        </section>
+    </main>
+    <footer class="bg-white shadow mt-12 p-4 text-center text-gray-500">
+        <p>&copy; 2025 Nuestra Empresa. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>

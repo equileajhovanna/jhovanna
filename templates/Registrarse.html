@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Registrarse</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- NAVBAR -->
+    <nav class="bg-blue-500 text-white shadow mb-8">
+        <div class="max-w-3xl mx-auto flex justify-between items-center px-6 py-4">
+            <a href="{% url 'registrarse' %}" class="font-semibold hover:text-blue-200 transition">Registrarse</a>
+            <a href="{% url 'sesion' %}" class="font-semibold hover:text-blue-200 transition">Sesión</a>
+            <a href="{% url 'nosotros' %}" class="font-semibold hover:text-blue-200 transition">Nosotros</a>
+        </div>
+    </nav>
+    <header class="bg-white shadow p-6 mb-8">
+        <h1 class="text-3xl font-bold text-center text-gray-900">Registrarse</h1>
+    </header>
+    <main class="max-w-md mx-auto px-6">
+        <form method="post" action="{% url 'registrarse' %}" class="bg-white rounded-lg shadow p-6 space-y-4">
+            {% csrf_token %}
+            <div>
+                <label for="nombre" class="block text-gray-700 font-semibold mb-1">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required class="w-full px-3 py-2 border rounded focus:outline-none focus:ring focus:border-blue-300 bg-gray-50">
+            </div>
+            <div>
+                <label for="correo" class="block text-gray-700 font-semibold mb-1">Correo Electrónico:</label>
+                <input type="email" id="correo" name="correo" required class="w-full px-3 py-2 border rounded focus:outline-none focus:ring focus:border-blue-300 bg-gray-50">
+            </div>
+            <div>
+                <label for="contraseña" class="block text-gray-700 font-semibold mb-1">Contraseña:</label>
+                <input type="password" id="contraseña" name="contraseña" required class="w-full px-3 py-2 border rounded focus:outline-none focus:ring focus:border-blue-300 bg-gray-50">
+            </div>
+            <button type="submit" class="w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700 transition">Registrarse</button>
+        </form>
+    </main>
+    <footer class="bg-white shadow mt-12 p-4 text-center text-gray-500">
+        <p>&copy; 2025 Nuestra Empresa. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
